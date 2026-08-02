@@ -1,0 +1,100 @@
+{
+  "company": {
+    "name": "RCA Expert",
+    "tagline": "A3 & 8D Problem-Solving in Minutes",
+    "description": "Built by quality engineers for quality engineers"
+  },
+  "hero": {
+    "title": "RCA Expert",
+    "subtitle": "A3 & 8D Problem-Solving in Minutes",
+    "cta": "Start Free Trial",
+    "subtext": "No credit card required. 14-day free trial."
+  },
+  "features": [
+    {
+      "icon": "⚡",
+      "title": "Fast",
+      "description": "Guided A3 templates. 30 minutes instead of 2 hours."
+    },
+    {
+      "icon": "📋",
+      "title": "Professional",
+      "description": "Full 8D workflow. Audit-ready PDFs. IATF compliant."
+    },
+    {
+      "icon": "👥",
+      "title": "Collaborative",
+      "description": "Assign team members. Comments. Approval workflow."
+    },
+    {
+      "icon": "💰",
+      "title": "Affordable",
+      "description": "₹3,999/month vs ₹50,000+ for SAP. 10x cheaper."
+    },
+    {
+      "icon": "📱",
+      "title": "Simple",
+      "description": "No training needed. Works like a form, not spreadsheet."
+    },
+    {
+      "icon": "✅",
+      "title": "Proven",
+      "description": "Built by ex-GE/Alstom quality engineer. Real experience."
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Starter",
+      "price": 1999,
+      "currency": "₹",
+      "billing": "per month",
+      "featured": false,
+      "features": ["1 user", "A3 templates", "PDF export", "Email support"],
+      "cta": "Start Free Trial"
+    },
+    {
+      "name": "Professional",
+      "price": 3999,
+      "currency": "₹",
+      "billing": "per month",
+      "featured": true,
+      "features": ["5 users", "A3 + 8D templates", "PDF export", "Team collaboration", "Email notifications", "Priority support"],
+      "cta": "Start Free Trial"
+    },
+    {
+      "name": "Enterprise",
+      "price": 9999,
+      "currency": "₹",
+      "billing": "per month",
+      "featured": false,
+      "features": ["Unlimited users", "All features", "Advanced analytics", "API access", "Priority support", "Custom integration"],
+      "cta": "Start Free Trial"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Saves 4 hours per RCA. We do 20+ RCAs per month. That's 80 hours saved. Game changer.",
+      "author": "Rajesh Kumar",
+      "title": "Quality Manager, Tier-1 Auto Supplier"
+    },
+    {
+      "quote": "Finally, an RCA tool that doesn't require IT support to set up. Works out of the box.",
+      "author": "Priya Sharma",
+      "title": "Quality Engineer, Electronics Manufacturer"
+    },
+    {
+      "quote": "Our auditor loved the audit trail and professional reports. Much better than Excel.",
+      "author": "Arjun Singh",
+      "title": "Plant Manager, Automotive Supplier"
+    },
+    {
+      "quote": "We switched from spreadsheets to RCA Expert in a single afternoon. No training needed.",
+      "author": "Sneha Patil",
+      "title": "Continuous Improvement Lead, Auto Components"
+    }
+  ],
+  "contact": {
+    "email": "rcaexpert.in@gmail.com",
+    "whatsapp": "+919876543210"
+  }
+}
